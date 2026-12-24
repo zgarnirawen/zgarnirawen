@@ -1,10 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:831843,45:DB2777,100:F9A8D4&height=220&section=header&text=Rawen%20Zgarni&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=DevOps%20%26%20Cloud%20Engineering%20%7C%20AI%20%26%20MLOps&descSize=17&descAlignY=60&animation=fadeIn">
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:FBCFE8,45:F9A8D4,100:EC4899&height=220&section=header&text=Rawen%20Zgarni&fontSize=54&fontColor=831843&fontAlignY=38&desc=DevOps%20%26%20Cloud%20Engineering%20%7C%20AI%20%26%20MLOps&descSize=17&descAlignY=60&animation=fadeIn">
-  <img width="100%" alt="Rawen Zgarni — DevOps and Cloud Engineering">
-</picture>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EC4899,50:F9A8D4,100:FBCFE8&height=220&section=header&text=Rawen%20Zgarni&fontSize=54&fontColor=831843&fontAlignY=38&desc=DevOps%20%26%20Cloud%20Engineering%20%7C%20AI%20%26%20MLOps&descSize=17&descAlignY=60&animation=fadeIn" alt="Pink header — Rawen Zgarni, DevOps and Cloud Engineering">
 
 <a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1300&color=DB4B91&center=true&vCenter=true&width=650&lines=Automating+software+delivery;Building+reliable+cloud-native+systems;Exploring+AI+engineering+and+MLOps" alt="Rotating introduction"/></a>
 
