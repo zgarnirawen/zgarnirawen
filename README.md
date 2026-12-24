@@ -162,9 +162,24 @@ A multilingual AI productivity assistant involving LLM integration, NLP, voice i
 Computer Engineering · Tunisia
 
 - TOEIC English Test — **940/990**
-- Cisco CCNA — Introduction to Networks
-- AWS Academy — Cloud Foundations
-- NVIDIA Deep Learning Institute — Deep Learning and Generative AI coursework
+
+## Certifications & credentials
+
+| Certification | Issuer | Date |
+|:--|:--|:--:|
+| **Building Agentic AI Applications with Large Language Models** | NVIDIA | Nov 2026 |
+| **Generative AI with Diffusion Models** | NVIDIA | Nov 2026 |
+| **AWS Academy Graduate — Cloud Foundations** | Amazon Web Services (AWS) | Nov 2026 |
+| **CCNA: Switching, Routing, and Wireless Essentials** | Cisco | Jun 2026 |
+| **CCNA: Introduction to Networks** | Cisco Networking Academy | May 2025 |
+
+<details>
+<summary><strong>NVIDIA credential IDs</strong></summary>
+
+- Building Agentic AI Applications with Large Language Models: `PXCPxQpDSra-1UDCmrUOMw`
+- Generative AI with Diffusion Models: `TauXuWfURMOBYNutOVkopw`
+
+</details>
 
 ---
 
