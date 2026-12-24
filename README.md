@@ -1,398 +1,227 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=120&section=header&text=rawen@github:~$&fontColor=00ff88&fontSize=38&fontAlignY=50&animation=fadeIn">
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/AI-00ff88?style=flat-square&labelColor=0d1117">
-  <img src="https://img.shields.io/badge/MLOps-38bdf8?style=flat-square&labelColor=0d1117">
-  <img src="https://img.shields.io/badge/DevOps-a78bfa?style=flat-square&labelColor=0d1117">
-  <img src="https://img.shields.io/badge/Systems-00ff88?style=flat-square&labelColor=0d1117">
-  <img src="https://img.shields.io/badge/Automation-38bdf8?style=flat-square&labelColor=0d1117">
-</p>
+# Rawen Zgarni
 
-<p align="center">
-  <strong>Computer Engineering Student · Tunisia</strong>
-</p>
+### Computer Engineering Student · DevOps & Cloud Engineering
 
----
+ENICarthage · Tunisia
 
-<p align="center">
-  <img src="https://img.shields.io/badge/$%20whoami-00ff88?style=for-the-badge&labelColor=0d1117">
-</p>
+Building reliable infrastructure, automating software delivery, and exploring intelligent systems.
 
-```text
-┌──────────────────────────────────────────────────────────────────────┐
-│                                                                      │
-│   RAWEN ZGARNI                                                       │
-│                                                                      │
-│   Computer Engineering Student                                       │
-│   ENICarthage · Tunisia                                              │
-│                                                                      │
-│   Interested in AI, MLOps, DevOps, systems and automation.           │
-│                                                                      │
-│   I like understanding what happens behind applications:             │
-│   infrastructure, deployment, automation, AI systems and             │
-│   the connections between all of them.                               │
-│                                                                      │
-└──────────────────────────────────────────────────────────────────────┘
-```
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rawen-zgarni-767117364/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/zgarnirawen)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:rawen.zgarni@enicar.ucar.tn)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/$%20./initialize.sh-00ff88?style=for-the-badge&labelColor=0d1117">
-</p>
-
-```text
-Initializing profile...
-
-[ OK ] Loading engineering interests
-[ OK ] Loading AI stack
-[ OK ] Loading infrastructure stack
-[ OK ] Loading current projects
-[ OK ] Loading system status
-
-System ready.
-```
+</div>
 
 ---
 
-<p align="center">
-  <img src="https://img.shields.io/badge/$%20cat%20about.txt-38bdf8?style=for-the-badge&labelColor=0d1117">
-</p>
+## About
 
-I am a Computer Engineering student at **ENICarthage, Tunisia**, interested in the intersection of **Artificial Intelligence, infrastructure, automation and reliable systems**.
+I'm a third-year Computer Engineering student at **ENICarthage**, aspiring to build a career in **DevOps and Cloud Engineering**.
 
-My focus is not limited to building applications. I am interested in what happens around them:
+I'm interested in reliable software delivery, CI/CD, infrastructure automation, containerization, cloud platforms, observability, and security. I enjoy troubleshooting systems, understanding how components work together, and turning manual processes into repeatable workflows.
 
-```text
-        AI
-        │
-        ▼
-   AI SYSTEMS
-        │
-        ▼
-      MLOps
-        │
-        ▼
-  Infrastructure
-        │
-        ▼
-     DevOps
-        │
-        ▼
-   Automation
-```
+Alongside infrastructure, I build AI-powered applications involving LLMs, NLP, RAG, and automated evaluation. AI and MLOps are complementary interests that broaden my approach to modern engineering.
 
-I learn by building systems, deploying them, debugging them and understanding how their different components work together.
+- **Focus:** DevOps, Cloud, CI/CD, Kubernetes, DevSecOps and observability.
+- **Also interested in:** AI agents, RAG systems and MLOps.
+- **Seeking:** a 2027 end-of-studies internship (PFE) in DevOps, Cloud, DevSecOps or MLOps.
+- **Languages:** English (TOEIC 940/990) · French (good professional proficiency).
 
----
+## Featured Projects
 
-<p align="center">
-  <img src="https://img.shields.io/badge/$%20tree%20~%2Fskills-a78bfa?style=for-the-badge&labelColor=0d1117">
-</p>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-```text
-~/skills
-│
-├── AI
-│   ├── LLMs
-│   ├── Generative AI
-│   ├── AI Agents
-│   ├── NLP
-│   ├── RAG
-│   ├── LangGraph
-│   └── pgvector
-│
-├── ML / DATA
-│   ├── Python
-│   ├── pandas
-│   ├── scikit-learn
-│   └── data processing
-│
-├── DEVOPS
-│   ├── Docker
-│   ├── Git
-│   ├── GitHub Actions
-│   ├── Ansible
-│   ├── CI/CD
-│   └── deployment
-│
-├── SYSTEMS
-│   ├── Linux
-│   ├── Ubuntu
-│   ├── Rocky Linux
-│   ├── networking
-│   └── server environments
-│
-├── BACKEND
-│   ├── Python
-│   ├── TypeScript
-│   ├── Java
-│   ├── FastAPI
-│   ├── Express
-│   ├── NestJS
-│   └── Spring Boot
-│
-├── DATABASES
-│   ├── PostgreSQL
-│   ├── MySQL
-│   ├── MongoDB
-│   └── SQLite
-│
-└── APPLICATIONS
-    ├── React
-    ├── Next.js
-    ├── Angular
-    ├── React Native
-    ├── Expo
-    └── Android
-```
+### [DevOps Task API](https://github.com/zgarnirawen/devops-task-api)
 
----
+An end-to-end DevOps project built around a containerized FastAPI and PostgreSQL application.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/$%20./current_focus-00ff88?style=for-the-badge&labelColor=0d1117">
-</p>
+- GitHub Actions CI pipeline and automated tests
+- SAST with Bandit and pip-audit; DAST with OWASP ZAP
+- Docker image build and publication
+- Kubernetes manifests tested with kind
+- AWS EC2 deployment through Systems Manager
+- Health verification and automatic rollback
+- Prometheus, Grafana, JSON logs and OpenTelemetry tracing
 
-```text
-[01] AI SYSTEMS
+**Stack:** Python · FastAPI · PostgreSQL · Docker · Kubernetes · GitHub Actions · AWS
 
-     LLM applications
-     AI agents
-     RAG
-     NLP
-     intent recognition
-     natural-language interfaces
+</td>
+<td width="50%" valign="top">
 
+### [Smart Healthcare Platform](https://github.com/zgarnirawen/Smart-Healthcare-Platform)
 
-[02] MLOps
+A connected-care educational platform built around a service-oriented, multi-protocol architecture.
 
-     reproducibility
-     validation
-     deployment
-     automation
-     monitoring
-     ML infrastructure
+- Spring Boot microservices and API Gateway
+- Keycloak authentication and JWT validation
+- REST, SOAP, GraphQL and gRPC services
+- PostgreSQL and Docker Compose
+- Automated tests and service integration
 
+**Stack:** Java · Spring Boot · Python · PostgreSQL · Keycloak · Docker
 
-[03] DEVOPS
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-     Docker
-     GitHub Actions
-     Ansible
-     Linux
-     CI/CD
-     deployment automation
+### [SOC Detection Laboratory](https://github.com/zgarnirawen/mini-soc-detection-pipeline)
 
+A cybersecurity course project: a laboratory SOC for exploring network and host monitoring.
 
-[04] SYSTEMS
+- Network detection with Suricata and Zeek
+- Host monitoring with Wazuh
+- Centralized security logs with Splunk
+- Grafana monitoring dashboards
+- Isolated lab environment for security exercises
 
-     Linux administration
-     networking
-     self-hosted environments
-     distributed services
-     observability
-     reliability
-```
+**Stack:** Linux · Suricata · Zeek · Wazuh · Splunk · Grafana
 
----
+</td>
+<td width="50%" valign="top">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/$%20ls%20~%2Fprojects-38bdf8?style=for-the-badge&labelColor=0d1117">
-</p>
+### [Multilingual AI Productivity Assistant](https://github.com/zgarnirawen/Multilingual-AI-Productivity-Assistant)
 
-### `01` — Multilingual AI Productivity Assistant
+A French- and English-speaking assistant that turns natural-language and voice requests into validated productivity actions.
 
-```text
-┌──────────────────────────────────────────────────────────────────────┐
-│                  MULTILINGUAL AI ASSISTANT                           │
-│                                                                      │
-│   TEXT / VOICE                                                       │
-│        │                                                             │
-│        ▼                                                             │
-│   INTENT DETECTION                                                   │
-│        │                                                             │
-│        ▼                                                             │
-│   ENTITY EXTRACTION                                                  │
-│        │                                                             │
-│        ▼                                                             │
-│   ACTION PROPOSAL                                                    │
-│        │                                                             │
-│        ▼                                                             │
-│   USER CONFIRMATION                                                  │
-│        │                                                             │
-│        ▼                                                             │
-│   ACTION EXECUTION                                                   │
-│                                                                      │
-└──────────────────────────────────────────────────────────────────────┘
-```
+- LLM-based intent detection and entity extraction
+- Voice input and spoken responses
+- Confirmation before executing actions
+- Typed Todo and Agenda connectors
+- Regression tests and evaluation dataset
+- Safe fallback when an AI provider is unavailable
 
-**Stack**
+**Stack:** TypeScript · React Native · Expo · Express · Prisma · SQLite
 
-`TypeScript` · `Express` · `React Native` · `Expo` · `Groq` · `LLaMA 3.3` · `Prisma` · `SQLite`
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-**Focus:** multilingual interaction, LLM integration, intent detection, entity extraction, voice interaction, confirmation-based actions and automated validation.
+### [Enterprise Mail Infrastructure](https://github.com/zgarnirawen/posteio-mail-server)
 
-**2026 — AI Summer Internship at 3LM Solutions**
+A containerized mail-server lab with reverse proxying, network isolation, and infrastructure monitoring.
 
----
+- Docker Compose deployment
+- Nginx reverse proxy and HTTPS
+- Rocky Linux environment
+- Prometheus and Grafana monitoring
+- cAdvisor and Cockpit administration
 
-### `02` — Delivery Supervision Platform
+**Stack:** Rocky Linux · Docker · Nginx · Prometheus · Grafana
 
-```text
-                         ┌─────────────────┐
-                         │ Android Client  │
-                         └────────┬────────┘
-                                  │
-                                  ▼
-                         ┌─────────────────┐
-                         │  Spring Boot    │
-                         │      API        │
-                         └───────┬─────────┘
-                                 │
-                       ┌─────────┴─────────┐
-                       │                   │
-                       ▼                   ▼
-                 PostgreSQL             Oracle
-                       │
-                       ▼
-                  Firebase / FCM
-```
+</td>
+<td width="50%" valign="top">
 
-**Stack**
+### [Delivery Supervision Mobile App](https://github.com/zgarnirawen/supervision-livraisons-mobile)
 
-`Java` · `Android` · `Spring Boot` · `PostgreSQL` · `Oracle` · `Firebase` · `JWT`
+A mobile and backend solution for delivery tracking and operational supervision.
 
-Mobile and backend platform focused on delivery supervision workflows, authentication, database integration and notifications.
+- Native Android application
+- Spring Boot REST API secured with JWT
+- Oracle and PostgreSQL integration
+- Python synchronization scripts
+- Firebase integration
+
+**Stack:** Java · Android · Spring Boot · PostgreSQL · Oracle · Python
+
+</td>
+</tr>
+</table>
+
+## Experience
+
+| Experience | Focus |
+|---|---|
+| **Neoxion · DevOps Internship (2026)** | CI/CD automation for a multi-service platform using GitHub Actions, Docker and Ansible; deployment validation, health checks, rollback, Kubernetes and observability. |
+| **3LM Solutions · AI Engineering Internship (2026)** | Multilingual AI assistant, LLM integration, NLP, voice interaction, API connectors, regression testing and evaluation workflows. |
+
+## Technical Skills
+
+<table>
+<tr>
+<td valign="top" width="50%">
+
+**DevOps & Automation**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+
+CI/CD · Docker Compose · Git · Linux · Bash
+
+**Cloud & Systems**
+
+AWS · EC2 · Rocky Linux · Ubuntu · Networking · Server administration
+
+</td>
+<td valign="top" width="50%">
+
+**Monitoring & Security**
+
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square&logo=opentelemetry&logoColor=white)
+
+Jaeger · SAST · DAST · Wazuh · Splunk · Suricata · Zeek
+
+**AI & MLOps**
+
+LLMs · RAG · LangChain · LangGraph · NLP · AI agents · pgvector · Model evaluation
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**Programming & Backend**
+
+Python · Java · TypeScript · JavaScript · FastAPI · Spring Boot · Node.js · Express
+
+</td>
+<td valign="top">
+
+**Databases & Frontend**
+
+PostgreSQL · MySQL · MongoDB · SQLite · React · Next.js · Angular · React Native
+
+</td>
+</tr>
+</table>
+
+## Education & Learning
+
+**École Nationale d'Ingénieurs de Carthage (ENICarthage)**  
+Computer Engineering · Tunisia
+
+**Selected training**
+- TOEIC English Test — 940/990
+- Cisco CCNA — Introduction to Networks
+- AWS Academy — Cloud Foundations
+- NVIDIA Deep Learning Institute — Deep Learning and Generative AI coursework
+
+## GitHub Activity
+
+<div align="center">
+
+[![GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=zgarnirawen&bg_color=ffffff&color=334155&line=2563eb&point=0f172a&area=true&hide_border=true)](https://github.com/zgarnirawen)
+
+</div>
 
 ---
 
-### `03` — ENICarthage Forum
+<div align="center">
 
-```text
-                         ┌──────────────┐
-                         │   Angular    │
-                         └──────┬───────┘
-                                │
-                                ▼
-                         ┌──────────────┐
-                         │ Spring Boot  │
-                         └──────┬───────┘
-                                │
-              ┌─────────────────┼─────────────────┐
-              │                 │                 │
-              ▼                 ▼                 ▼
-            MySQL           WebSockets            AI
-```
+### Let's connect
 
-**Stack**
+I'm always interested in learning from other engineers, exchanging ideas, and contributing to meaningful software and infrastructure projects.
 
-`Angular` · `Spring Boot` · `MySQL` · `JWT` · `WebSockets` · `Python`
+[LinkedIn](https://www.linkedin.com/in/rawen-zgarni-767117364/) · [Email](mailto:rawen.zgarni@enicar.ucar.tn) · [GitHub](https://github.com/zgarnirawen)
 
-Collaborative platform involving role-based workflows, task management, workshops, dashboards and AI-assisted functionality.
-
----
-
-<p align="center">
-  <img src="https://img.shields.io/badge/$%20cat%20experience.log-a78bfa?style=for-the-badge&labelColor=0d1117">
-</p>
-
-```text
-2026
-│
-└── 3LM Solutions
-    └── AI Summer Internship
-        └── Multilingual AI Productivity Assistant
-
-
-2025
-│
-└── NextGen Coding
-    └── Software Engineering Internship
-```
-
----
-
-<p align="center">
-  <img src="https://img.shields.io/badge/$%20./engineering_philosophy.sh-00ff88?style=for-the-badge&labelColor=0d1117">
-</p>
-
-```text
-[01] Understand the system before automating it.
-
-[02] Prefer reproducible environments over manual operations.
-
-[03] Treat deployment as part of engineering.
-
-[04] Build systems that can be tested and improved.
-
-[05] Learn by working with real infrastructure.
-
-[06] Break things. Debug them. Understand why they broke.
-
-[07] Automate what should not be done manually.
-```
-
----
-
-<p align="center">
-  <img src="https://img.shields.io/badge/$%20git%20status-38bdf8?style=for-the-badge&labelColor=0d1117">
-</p>
-
-```text
-On branch learning
-
-Changes not staged for commit:
-
-    modified:   AI
-    modified:   MLOps
-    modified:   DevOps
-    modified:   Infrastructure
-
-Untracked files:
-
-    curiosity/
-    experiments/
-    ideas/
-
-nothing to commit -- still building.
-```
-
----
-
-<p align="center">
-  <img src="https://img.shields.io/badge/$%20./connect.sh-a78bfa?style=for-the-badge&labelColor=0d1117">
-</p>
-
-<p align="center">
-  <a href="https://github.com/zgarnirawen">
-    <img src="https://img.shields.io/badge/GitHub-00ff88?style=for-the-badge&logo=github&logoColor=black&labelColor=0d1117">
-  </a>
-</p>
-
----
-
-<p align="center">
-  <img src="https://img.shields.io/badge/$%20./contributions-00ff88?style=for-the-badge&labelColor=0d1117">
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/zgarnirawen/zgarnirawen/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake">
-</p>
-
----
-
-<p align="center">
-  <img src="https://img.shields.io/badge/$%20systemctl%20status%20rawen-a78bfa?style=for-the-badge&labelColor=0d1117">
-</p>
-
-```text
-● rawen.service
-
-   Active: active (learning)
-   Focus : AI · MLOps · DevOps · Systems
-   Mode  : building / experimenting / deploying
-```
-
-<p align="center">
-  <code>rawen@github:~$ _</code>
-</p>
+</div>
