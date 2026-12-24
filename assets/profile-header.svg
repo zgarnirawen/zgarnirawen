@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+  <title id="title">Rawen Zgarni</title>
+  <desc id="desc">Pink gradient profile banner for DevOps and Cloud Engineering, AI and MLOps.</desc>
+  <defs>
+    <linearGradient id="pink" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ec4899"/>
+      <stop offset=".52" stop-color="#f9a8d4"/>
+      <stop offset="1" stop-color="#fce7f3"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="260" rx="22" fill="url(#pink)"/>
+  <circle cx="1030" cy="42" r="150" fill="#fff" opacity=".13"/>
+  <circle cx="1100" cy="230" r="190" fill="#be185d" opacity=".09"/>
+  <path d="M0 205 C180 160 290 265 470 215 S760 150 930 205 S1110 240 1200 185 V260 H0Z" fill="#fff" opacity=".22"/>
+  <path d="M0 0 H1200 V24 C970 80 810 8 620 44 S260 95 0 42Z" fill="url(#shine)"/>
+  <g fill="#831843" font-family="Segoe UI, Arial, sans-serif">
+    <text x="600" y="112" text-anchor="middle" font-size="58" font-weight="700" letter-spacing="1">Rawen Zgarni</text>
+    <text x="600" y="158" text-anchor="middle" font-size="22" font-weight="500" letter-spacing="2">DEVOPS &amp; CLOUD ENGINEERING</text>
+    <text x="600" y="192" text-anchor="middle" font-size="17" letter-spacing="1.4">AI  ·  MLOps  ·  AUTOMATION</text>
+  </g>
+  <g fill="#fff" opacity=".75">
+    <circle cx="130" cy="75" r="4"/><circle cx="160" cy="96" r="2.5"/><circle cx="1040" cy="100" r="4"/><circle cx="1080" cy="125" r="2.5"/>
+  </g>
+</svg>
